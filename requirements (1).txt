@@ -1,0 +1,8 @@
+# ===== Telco Churn Analytics: daftar library =====
+streamlit>=1.50.0      # framework web app (dibutuhkan untuk width="stretch")
+scikit-learn>=1.4.0    # Logistic Regression, K-Means, PCA, silhouette score, metrik evaluasi
+pandas>=2.1.0          # olah data
+numpy>=1.26.0          # perhitungan numerik + implementasi K-Medoids
+plotly>=5.20.0         # grafik interaktif: sunburst, treemap, radar, heatmap, cumulative gains
+joblib>=1.3.0          # memuat telco_churn_model.pkl (opsional)
+kmodes>=0.12.2         # algoritma K-Modes & K-Prototypes untuk menu Clustering

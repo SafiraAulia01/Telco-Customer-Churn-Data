@@ -1,0 +1,14 @@
+# 📈 Tema Telco Churn Analytics: ekonomi × telekomunikasi (soft merah · oranye · pink)
+[theme]
+base = "light"
+primaryColor = "#D9506A"              # merah-rose: slider, radio, checkbox, toggle
+backgroundColor = "#FFF8F3"           # krem lembut
+secondaryBackgroundColor = "#FFEDE4"  # latar input & widget (peach muda)
+textColor = "#3A2A2E"                 # teks gelap agar kontras
+font = "sans serif"
+
+[server]
+maxUploadSize = 50                    # batas upload CSV (MB)
+
+[browser]
+gatherUsageStats = false
