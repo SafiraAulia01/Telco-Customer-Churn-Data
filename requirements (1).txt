@@ -6,3 +6,4 @@ numpy>=1.26.0          # perhitungan numerik + implementasi K-Medoids
 plotly>=5.20.0         # grafik interaktif: sunburst, treemap, radar, heatmap, cumulative gains
 joblib>=1.3.0          # memuat telco_churn_model.pkl (opsional)
 kmodes>=0.12.2         # algoritma K-Modes & K-Prototypes untuk menu Clustering
+joblib==1.4.2
